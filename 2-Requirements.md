@@ -22,3 +22,5 @@ Raspberry Pi, which is a development card used in hobby electronics, IoT and dif
 * Python 3
 * Fritzing
 * Libraries
+
+➡️  [Software Setup](https://github.com/mbrksntrk/Kirpi/wiki/3-Software-Setup)
