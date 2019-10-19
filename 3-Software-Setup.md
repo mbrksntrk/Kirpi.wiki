@@ -21,6 +21,8 @@ Also, FM radio transmitter program should be cloned in home directory of user by
 ## Password setting
 Raspbian is a Linux distro which based on Debian. The default user password should be changed after installation in order to use it for SSH and remote desktop (VNC) connections. Password can be changed by `passwd` command. After command entered, terminal will ask you for new password twice.
 
+![1](https://user-images.githubusercontent.com/32896514/67152315-11fc8700-f2dc-11e9-9c5e-ab9764c55b3b.png)
+
 ## Enable SSH and VNC 
 Project required remote shell and remote desktop connection for easy control and debugging. VNC is not strictly necessary but required for setting up the system without external display. In order to enable SSH and VNC the following instructions should be done: 
 * On your Raspberry Pi, boot into the graphical desktop.
