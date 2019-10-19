@@ -130,3 +130,7 @@ tts.save("report.mp3")
 ```python
 os.system('sox -t mp3 report.mp3 -t wav - | sudo PiFmRds/src/pi_fm_rds -audio - -freq 77.0 -ps KIRPI-FM')
 ```
+
+***
+
+➡️ [Code and License Policy](https://github.com/mbrksntrk/Kirpi/wiki/6-Code-and-License-Policy)
