@@ -1,5 +1,3 @@
-# SETTING UP THE SYSTEM
-
 ## Operating System
 ### Raspbian OS
 ![](https://www.raspbian.org/static/common/raspbian_logo.png)
