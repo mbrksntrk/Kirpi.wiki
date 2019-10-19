@@ -1,1 +1,3 @@
 The Kirpi project covers to make a simple device that that collects, store and broadcast the environmental variables that including light, humidity, proximity, temperature information. This project inspired from Automatic Terminal Information System (ATIS) which are used in aviation industry. ATIS is a broadcast system that give terminal name, weather, time, delay, visibility information report to pilot radio of arriving aircrafts. Project device can collect simple information, process and store data, share them by Telegram channel and broadcast by FM radio using pre-defined frequency. 
+
+Next Page ➡️  [Requirements](https://github.com/mbrksntrk/Kirpi/wiki/2-Requirements)
