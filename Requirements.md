@@ -14,7 +14,7 @@ The project is combination of different hardware components and software that ru
 * MicroSD Card
 * Capacitor
 
-Raspberry Pi, which is a development card used in hobby electronics, IoT and different sectors of technology, selected for this project and **Model 3 B+** used in demo section.  Goal of getting environmental variables requires to use of compatible digital sensors. * RHT-1 Sensor is used for both temperature and humidity, * HC-RS04 Sensor is used for measure proximity and an **LDR **sensor is used for measuring light level. 
+Raspberry Pi, which is a development card used in hobby electronics, IoT and different sectors of technology, selected for this project and **Model 3 B+** used in demo section.  Goal of getting environmental variables requires to use of compatible digital sensors. **RHT-1** Sensor is used for both temperature and humidity, **HC-RS04** Sensor is used for measure proximity and an **LDR**sensor is used for measuring light level. 
 
 ## Software 
 
