@@ -30,3 +30,7 @@ Project required remote shell and remote desktop connection for easy control and
 * Ensure **VNC** and **SSH** is Enabled.
 
 Testing the connection is essential after these steps. 
+
+***
+
+[Hardware Setup](https://github.com/mbrksntrk/Kirpi/wiki/4-Hardware-Setup)
