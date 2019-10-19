@@ -33,4 +33,4 @@ Testing the connection is essential after these steps.
 
 ***
 
-[Hardware Setup](https://github.com/mbrksntrk/Kirpi/wiki/4-Hardware-Setup)
+➡️ [Hardware Setup](https://github.com/mbrksntrk/Kirpi/wiki/4-Hardware-Setup)
