@@ -1,1 +1,0 @@
-➡️  [Requirements](https://github.com/mbrksntrk/Kirpi/wiki/2-Requirements)
