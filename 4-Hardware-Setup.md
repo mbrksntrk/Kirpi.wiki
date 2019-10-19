@@ -36,3 +36,6 @@ The circuit can be so complex but good wiring is a solution to effective work on
 ![image](https://user-images.githubusercontent.com/32896514/67152340-80d9e000-f2dc-11e9-8611-c9525a1a9feb.png)
 ![image](https://user-images.githubusercontent.com/32896514/67152342-8505fd80-f2dc-11e9-983a-543469b13f51.png)
 
+***
+
+➡️ [The Script](https://github.com/mbrksntrk/Kirpi/wiki/5-The-Script)
